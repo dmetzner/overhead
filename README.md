@@ -80,6 +80,13 @@ in place and each row can be removed.
 File sources aren't auto-refreshed (browsers don't let a page silently re-read
 an arbitrary local path) — hit **Re-import** on that row to pick the file again.
 
+A URL source is fetched by your browser, from your network, so it can reach
+anything you can: `localhost`, an intranet host, a cloud metadata address. That
+is the point for a dev backend, but a source that arrived in a share link is
+someone else's URL — read it before you switch to that profile and hit
+**Refresh all**. Nothing is fetched until you do: importing a config or opening
+the popup never triggers a request.
+
 The response/file content must match this shape:
 
 ```json
