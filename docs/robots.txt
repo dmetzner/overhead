@@ -2,4 +2,22 @@
 User-agent: *
 Allow: /
 
+# These collect training data or feed SEO tools: they cost traffic and bring no visitor. Search engines,
+# AI search (OAI-SearchBot, Claude-SearchBot, PerplexityBot) and link previews stay welcome.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Bytespider
+User-agent: Amazonbot
+User-agent: Diffbot
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+User-agent: DotBot
+User-agent: BLEXBot
+User-agent: DataForSeoBot
+User-agent: tphotobot
+Disallow: /
+
 Sitemap: https://overhead.metzner.uk/sitemap.xml
